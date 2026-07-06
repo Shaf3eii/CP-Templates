@@ -1,31 +1,34 @@
-// Fenwick tree uses 1-based indexing
-// User-facing indices are 0-based
-// get sum of range [0, idx] (0-based)
-// add delta to index idx (0-based)
 
-template<class T>
-struct Fenwick {
+struct BIT {
+    vector<int> bit;
     int n;
-    vector<T> a, bit;
- 
-    Fenwick(int _n = 0) { // build the BIT
-        n = _n + 1;
-        a = bit = vector<T>(n + 1);
+    
+    BIT(int n = 0) {
+        this->n = n;
+        bit = vector<int> (n + 1, 0);      
     }
  
-    void add(int idx, T delta) { // add a value to an index
-        a[idx] += delta;
-        for (int i = idx + 1; i <= n; i += i & -i) bit[i] += delta;
+    void add(int idx, int val) {
+        for (; idx <= n; idx += (idx & (-idx))) bit[idx] += val;
     }
  
-    void set(int idx, T val) { add(idx, val - a[idx]); } // set a value to an index
- 
-    T query(int idx) { // get [0, idx]
-        T sum = 0;
-        for (int i = idx + 1; i >= 1; i -= i & -i) sum += bit[i];
-        return sum;
+    int sum(int idx) {
+        int ret = 0;
+        for (; idx >= 1; idx -= (idx & (-idx))) ret += bit[idx];
+        return ret;
     }
  
-    T query(int l, int r) { return query(r) - query(l - 1); } // get [l, r]
-}; 
+    int query(int l, int r) { return sum(r) - sum(l - 1); }
  
+    int query(int k) {
+        int idx = 0;
+        for (int b = 20; b >= 0; --b) { // get the k-th smallest element upto 1e6
+            int nxt = idx + (1ll << b);
+            if (nxt <= n and bit[nxt] < k) {
+                idx = nxt;
+                k -= bit[nxt];
+            }
+        }
+        return idx + 1; 
+    }
+};
