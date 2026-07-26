@@ -8,41 +8,20 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1da89f3c-f98f-472b-87bf-b65f15f47ad6" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/../../BinaryTrie.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Bitwise Operations.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Bubble Sort.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Check Is Prime.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Combinatorics.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Coordinate_Compression.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Count Sort.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../D&amp;C Count Inversions.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../DSU.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../DoubleHashing.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../FenwickTrees.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Get divisors.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Insertion Sort.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../LIS O(NLogN).cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../LazyPropagationSparseSegTree.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../LinearSieve.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Monotonic Stack.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Naive Sieve.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Number of divisors.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../PrefixSum2D.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../PrimeFactorization.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../SegmentTree.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../SegmentTreeWithLazy.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Selection Sort.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../SingleHashing.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../SparseTable.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../String.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Trie.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../check_bipartite.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../fastPower.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../fstream.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../get diameter of tree.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../multiply String With Integer.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../prefixFrequency.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../subsets with masks.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Data Structures/Segment Trees/PST.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../Data Structures/Segment Trees/PST.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HLD/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HLD/HLD_Edges.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../HLD/HLD_Edges.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../HLD/HLD_Vertex.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/LCA.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/LCA.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Math/.idea/Math.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Math/.idea/Math.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Math/.idea/material_theme_project_new.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Math/.idea/material_theme_project_new.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Math/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Math/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../String/.idea/String.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../String/.idea/editor.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../String/.idea/material_theme_project_new.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../String/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../String/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../String/.idea/workspace.xml" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -64,34 +43,34 @@
     <option name="minorVersion" value="3.4" />
     <option name="productBranch" value="Classic" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 1,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3COpbHOCqhupHnQm6pnhtj4C8Ln" />
-  <component name="ProjectStatusUIService"><![CDATA[{
-  "uiKindId": "Widget"
-}]]></component>
+  <component name="ProjectStatusUIService">{
+  &quot;uiKindId&quot;: &quot;Widget&quot;
+}</component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.RadMigrateCodeStyle": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "cf.first.check.clang-format": "false",
-    "cidr.known.project.marker": "true",
-    "git-widget-placeholder": "main",
-    "org.rust.first.attach.projects": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;org.rust.first.attach.projects&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration default="true" type="PythonConfigurationType" factoryName="Python">
       <option name="ENV_FILES" value="" />
@@ -137,6 +116,7 @@
       <option name="presentableId" value="Default" />
       <updated>1776266542076</updated>
       <workItem from="1776266545327" duration="170000" />
+      <workItem from="1784406794822" duration="39000" />
     </task>
     <servers />
   </component>

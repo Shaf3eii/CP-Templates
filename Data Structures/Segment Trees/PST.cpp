@@ -67,7 +67,32 @@ struct PST {
         return k_thSmallest(u->right, v->right, lca->right, plca->right, k - cnt, mid + 1, r);
     }
 
+    // on trees
     int k_thSmallest(int v, int u, int lca, int plca, int k) { return k_thSmallest(roots[u], roots[v], roots[lca], roots[plca], k, 0, n - 1); }
+
+    int k_thSmallest(Node* u, Node* v, int k, int l, int r) {
+        if (l == r) return l;
+
+        int mid = (l + r) / 2;
+        int cnt = u->left->sum - v->left->sum;
+        if (cnt >= k) return k_thSmallest(u->left, v->left, k, l, mid);
+        return k_thSmallest(u->right, v->right, k - cnt, mid + 1, r);
+    }
+
+    // on arrays
+    int k_thSmallest(int v, int u, int k) { return k_thSmallest(roots[u], roots[v - 1], k, 0, n - 1); }
+
+    int k_thLargest(Node* u, Node* v, int k, int l, int r) {
+        if (l == r) return l;
+
+        int mid = (l + r) / 2;
+        int cnt = (v->right ? v->right->sum : 0);
+
+        if (cnt >= k) return k_thLargest(u->right, v->right, k, mid + 1, r);
+        return k_thLargest(u->left, v->left, k - cnt, l, mid);
+    }
+
+    int k_thLargest(int l, int r, int k) { return k_thLargest(roots[l], roots[r], k, 0, n - 1); }
 
     int k_thOne(Node* u, int l, int r, int k) {
         if (!u or u->sum <= k) return r;
