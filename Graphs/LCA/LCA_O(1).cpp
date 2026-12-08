@@ -52,6 +52,18 @@ int lca(int u, int v) {
  
     return up[u][0];
 }
+
+int kthOnPath(int u, int v, int k) {
+    int lc = lca(u, v);
+
+    int du = depth[u] - depth[lc];
+    int dv = depth[v] - depth[lc];
+
+    if (k <= du)
+        return k_thAncestor(u, k);
+
+    return k_thAncestor(v, du + dv - k);
+}
  
 int len(int u, int v) { // the long of the path from u to v
     return depth[u] + depth[v] - 2 * depth[lca(u, v)];

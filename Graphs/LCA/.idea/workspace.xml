@@ -5,23 +5,14 @@
   </component>
   <component name="BackendCodeEditorMiscSettings">
     <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
+    <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1da89f3c-f98f-472b-87bf-b65f15f47ad6" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/../../Data Structures/Segment Trees/PST.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../Data Structures/Segment Trees/PST.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HLD/.idea/workspace.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HLD/HLD_Edges.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../HLD/HLD_Edges.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../HLD/HLD_Vertex.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/LCA.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/LCA.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Math/.idea/Math.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Math/.idea/Math.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Math/.idea/material_theme_project_new.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Math/.idea/material_theme_project_new.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Math/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Math/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../String/.idea/String.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../String/.idea/editor.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../String/.idea/material_theme_project_new.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../String/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../String/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../String/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Bitmasks/.idea/material_theme_project_new.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Bitmasks/.idea/material_theme_project_new.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Bitmasks/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Bitmasks/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LCA_O(1).cpp" beforeDir="false" afterPath="$PROJECT_DIR$/LCA_O(1).cpp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -117,6 +108,7 @@
       <updated>1776266542076</updated>
       <workItem from="1776266545327" duration="170000" />
       <workItem from="1784406794822" duration="39000" />
+      <workItem from="1796501574410" duration="11000" />
     </task>
     <servers />
   </component>
